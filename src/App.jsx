@@ -1,6 +1,7 @@
-import { Suspense } from "react";
+import React, { Suspense, useState } from "react";
 import "./App.css";
 import Countries from "./component/countries/Countries";
+import Modal from "./component/modal/Modal";
 
 const countriesPromise = fetch(
   "https://openapi.programming-hero.com/api/all"
@@ -10,7 +11,7 @@ function App() {
   return (
     <>
       <Suspense fallback={<h2>Countries data loading...</h2>}>
-        <Countries countriesPromise={countriesPromise}></Countries>
+        <Countries countriesPromise={countriesPromise} />
       </Suspense>
     </>
   );

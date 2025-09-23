@@ -8,6 +8,7 @@ const Country = ({
   visitedFlags,
 }) => {
   const [visited, setVisited] = useState(false);
+  const [open, setOpen] = useState(false);
   //console.log(country);
 
   const handleVisited = () => {
